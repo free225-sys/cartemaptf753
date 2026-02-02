@@ -1,0 +1,15 @@
+# Environnement VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Variables sensibles
+.env
+
+# OS
+.DS_Store
+Thumbs.db
